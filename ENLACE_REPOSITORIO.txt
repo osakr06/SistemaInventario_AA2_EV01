@@ -4,4 +4,3 @@ PROYECTO: Sistema de Inventario en Java con JDBC
 ENLACE DEL REPOSITORIO GITHUB:
 https://github.com/osakr06/SistemaInventario_AA2_EV01
 
-Nota: reemplazar la linea anterior por la URL real del repositorio despues de crearlo y subir el proyecto.
