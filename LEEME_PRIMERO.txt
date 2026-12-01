@@ -1,0 +1,6 @@
+1. Instala Java 17 o superior y Apache Maven.
+2. Abre una terminal dentro de esta carpeta (donde esta pom.xml).
+3. Ejecuta: mvn clean compile exec:java
+4. El programa creara automaticamente data/inventario.db.
+5. Revisa README.md y docs/ para conocer la estructura, estandares y pruebas.
+6. Crea tu repositorio GitHub y actualiza ENLACE_REPOSITORIO.txt con la URL verdadera.
